@@ -1,0 +1,8 @@
+{
+  "name": "Blog Translator",
+  "build": { "dockerfile": "../Dockerfile" },
+  "settings": { "terminal.integrated.shell.linux": "/bin/bash" },
+  "extensions": ["ms-python.python"],
+  "postCreateCommand": "pip install --user -r requirements.txt",
+  "remoteUser": "root"
+}

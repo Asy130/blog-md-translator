@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    container_name: web
+    ports:
+      - "8080:8000"
+    volumes:
+      - .:/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+networks:
+  blog-net:
+    driver: bridge
